@@ -1,1 +1,156 @@
-/* You can add global styles to this file, and also import other style files */
+/* ============================================================
+   NAKART — Custom design system (static HTML + Bootstrap 5)
+   ============================================================ */
+
+/* Design tokens / color palette */
+:root {
+  --nk-primary: #0d6efd;
+  --nk-primary-hover: #0b5ed7;
+  --nk-secondary: #6c757d;
+  --nk-accent: #ff6f00;
+  --nk-success: #198754;
+  --nk-warning: #ffc107;
+  --nk-danger: #dc3545;
+  --nk-dark: #212529;
+  --nk-body-bg: #f4f6f9;
+  --nk-card-bg: #ffffff;
+  --nk-border: #e9ecef;
+  --nk-radius: 0.9rem;
+  --nk-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --nk-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.10);
+  --nk-transition: 0.25s ease;
+  --nk-star-color: #ffc107;
+}
+
+body {
+  background: var(--nk-body-bg);
+  color: var(--nk-dark);
+}
+
+/* Accessible focus states */
+.form-control:focus,
+.form-select:focus,
+.btn:focus,
+.nav-link:focus,
+.form-check-input:focus {
+  outline: 2px solid var(--nk-primary);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 0.6rem;
+}
+.btn-primary {
+  background: var(--nk-primary);
+  border-color: var(--nk-primary);
+}
+.btn-primary:hover {
+  background: var(--nk-primary-hover);
+  border-color: var(--nk-primary-hover);
+}
+.btn-outline-primary {
+  color: var(--nk-primary);
+  border-color: var(--nk-primary);
+}
+.btn-outline-primary:hover {
+  background: var(--nk-primary);
+  border-color: var(--nk-primary-hover);
+}
+
+/* Cards */
+.card {
+  border: 1px solid var(--nk-border);
+  border-radius: var(--nk-radius);
+  background: var(--nk-card-bg);
+  transition: box-shadow var(--nk-transition), transform var(--nk-transition);
+}
+.card:hover {
+  box-shadow: var(--nk-shadow-hover);
+  transform: translateY(-2px);
+}
+
+/* Product card image hover effect */
+.product-img {
+  transition: transform var(--nk-transition);
+}
+.product-card:hover .product-img {
+  transform: scale(1.04);
+}
+
+/* Hidden overlay actions on product cards */
+.product-actions {
+  opacity: 0;
+  transition: opacity var(--nk-transition);
+}
+.product-card:hover .product-actions {
+  opacity: 1;
+}
+
+/* Rating stars */
+.rating-stars {
+  color: var(--nk-star-color);
+}
+
+/* Discount badge */
+.badge-discount {
+  background-color: var(--nk-danger);
+}
+
+/* Tabs */
+.nav-tabs .nav-link {
+  border: none;
+  color: var(--nk-secondary);
+  border-bottom: 2px solid transparent;
+  margin-right: 0;
+}
+.nav-tabs .nav-link.active {
+  color: var(--nk-primary);
+  border-bottom-color: var(--nk-primary);
+  font-weight: 600;
+}
+
+/* Password-strength meter */
+.strength-meter {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--nk-border);
+  overflow: hidden;
+  margin-top: 0.25rem;
+}
+.strength-fill {
+  height: 100%;
+  width: 60%;
+  background-color: var(--nk-warning);
+  transition: width var(--nk-transition), background-color var(--nk-transition);
+}
+
+/* Empty states */
+.empty-state {
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+/* Promo strip items */
+.promo-item {
+  border-radius: var(--nk-radius);
+  padding: 1.5rem 1rem;
+  transition: transform var(--nk-transition);
+}
+.promo-item:hover {
+  transform: translateY(-2px);
+}
+
+/* Color option swatches */
+.color-swatch {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: block;
+  border: 2px solid transparent;
+}
+.color-swatch.active {
+  border-color: var(--nk-dark);
+}
+</style>

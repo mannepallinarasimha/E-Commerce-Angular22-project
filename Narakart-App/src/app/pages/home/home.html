@@ -1,0 +1,268 @@
+<section class="mb-4">
+  <!-- Hero carousel -->
+  <div id="heroCarousel" class="carousel slide mb-0" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-inner">
+      <!-- <div class="carousel-item active position-relative">
+        <img src="https://placehold.co/1200x400/0d6efd/ffffff?text=Summer+Collection" class="d-block w-100"
+             alt="Summer collection banner" loading="lazy">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center bg-dark bg-opacity-50">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-8">
+                <span class="badge bg-primary text-uppercase small mb-2 d-block">New Season</span>
+                <h1 class="fw-bold mb-3 text-white">Summer Collection</h1>
+                <p class="fs-5 text-white mb-4">Up to 40% off on seasonal favorites.</p>
+                <a href="/products" class="btn btn-primary btn-lg px-4">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div> -->
+      <div class="carousel-item position-relative">
+        <img src="https://placehold.co/1200x400/ff6f00/ffffff?text=Flash+Sale" class="d-block w-100"
+             alt="Flash sale banner" loading="lazy">
+        <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center bg-dark bg-opacity-50">
+          <div class="container">
+            <div class="row">
+              <div class="col-md-8">
+                <span class="badge bg-danger text-uppercase small mb-2 d-block">Flash Sale</span>
+                <h1 class="fw-bold mb-3 text-white">Tech Deals</h1>
+                <p class="fs-5 text-white mb-4">Electronics starting at $19.</p>
+                <a href="/products" class="btn btn-primary btn-lg px-4">Shop Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"
+            aria-label="Previous slide">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"
+            aria-label="Next slide">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<section class="mb-4">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2 class="h5 fw-bold mb-0">Featured Categories</h2>
+      <a class="text-muted small text-decoration-none" href="/products">View all</a>
+    </div>
+    <div class="row g-3">
+      <!-- Category 1 -->
+       @for(item of $categoriesList | async; track $index){
+      <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-shirt fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">{{item.categoryName}}</div>
+          </div>
+        </div>
+      </div>
+    }
+      <!-- Category 2 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-headphones fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Electronics</div>
+          </div>
+        </div>
+      </div> -->
+      <!-- Category 3 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-shoe fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Footwear</div>
+          </div>
+        </div>
+      </div> -->
+      <!-- Category 4 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-bag fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Accessories</div>
+          </div>
+        </div>
+      </div> -->
+      <!-- Category 5 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-house fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Home &amp; Living</div>
+          </div>
+        </div>
+      </div> -->
+      <!-- Category 6 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-watch fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Watches</div>
+          </div>
+        </div>
+      </div> -->
+      <!-- Category 7 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-tshirt fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Fashion</div>
+          </div>
+        </div>
+      </div> -->
+      <!-- Category 8 -->
+      <!-- <div class="col-6 col-sm-4 col-md-3 col-lg-2 col-xl-2">
+        <div class="card h-100 text-center border-0 shadow-sm">
+          <div class="card-body py-3">
+            <i class="bi bi-phone fs-1 text-primary mb-2 d-block"></i>
+            <div class="small fw-bold">Mobiles</div>
+          </div>
+        </div>
+      </div> -->
+    </div>
+  </div>
+</section>
+
+<section class="mb-4">
+  <div class="container">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2 class="h5 fw-bold mb-0">Trending Products</h2>
+      <a class="text-muted small text-decoration-none" href="/products">View all</a>
+    </div>
+    <div class="row g-4">
+      <!-- Product 1 -->
+       @for(item of productList(); track $index){
+      <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+        <div class="card product-card h-100 border-0 shadow-sm">
+          <div class="position-relative overflow-hidden bg-light">
+            <img src="{{item.productImageUrl}}"
+                 class="product-img card-img-top" alt="Test Product" loading="lazy">
+            <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-25%</span>
+            <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+              <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                <i class="bi bi-heart"></i>
+              </button>
+              <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                <i class="bi bi-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <div class="small text-muted mb-1">{{item.categoryName}}</div>
+            <h5 class="card-title fs-6 mb-1">{{item.productName}}</h5>
+            <div class="d-flex align-items-center mb-2">
+              <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+              <span class="text-muted small ms-1">(124)</span>
+            </div>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="fw-bold">{{item.productPrice}}</span>
+              <span class="text-muted small text-decoration-line-through">$133.00</span>
+            </div>
+            <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    }
+
+    </div>
+  </div>
+</section>
+
+<section class="mb-4 bg-white border rounded-4 shadow-sm">
+  <div class="container py-4">
+    <div class="row g-3">
+      <div class="col-6 col-md-4 promo-item d-flex align-items-center">
+        <i class="bi bi-truck fs-4 text-primary me-3"></i>
+        <div>
+          <div class="fw-bold small">Free Shipping</div>
+          <div class="text-muted small">On orders over $50</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 promo-item d-flex align-items-center">
+        <i class="bi bi-arrow-counterclockwise fs-4 text-success me-3"></i>
+        <div>
+          <div class="fw-bold small">Easy Returns</div>
+          <div class="text-muted small">30-day return policy</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-4 promo-item d-flex align-items-center">
+        <i class="bi bi-headset fs-4 text-info me-3"></i>
+        <div>
+          <div class="fw-bold small">24/7 Support</div>
+          <div class="text-muted small">Always here to help</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="mb-5 py-5 bg-primary rounded-4 text-white">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-8">
+        <h2 class="fw-bold mb-2">Join our newsletter</h2>
+        <p class="mb-0 opacity-75">Get the latest offers and new arrivals straight to your inbox.</p>
+      </div>
+      <div class="col-md-4">
+        <form class="d-flex" role="search">
+          <input class="form-control form-control-lg" type="email" placeholder="Your email" aria-label="Your email">
+          <button class="btn btn-outline-light ms-2" type="button" aria-label="Subscribe">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="border-top py-4 bg-white">
+  <div class="container">
+    <div class="row g-4 mb-3">
+      <div class="col-md-3">
+        <span class="fw-bold fs-6 d-block mb-2">NARAKART</span>
+        <ul class="list-unstyled small text-muted">
+          <li class="mb-1">123 Commerce Street</li>
+          <li class="mb-1">New York, NY 10001</li>
+          <li class="mb-1">+1 (555) 010-2030</li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Shop</h6>
+        <ul class="list-unstyled small text-muted">
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/">Home</a></li>
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/products">Products</a></li>
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/cart">Cart</a></li>
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Support</h6>
+        <ul class="list-unstyled small text-muted">
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/help">Help Center</a></li>
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/returns">Returns</a></li>
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/shipping">Shipping</a></li>
+          <li class="mb-1"><a class="text-reset text-decoration-none" href="/terms">Terms</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Follow Us</h6>
+        <div class="d-flex gap-2">
+          <a class="text-muted" href="#" aria-label="Facebook"><i class="bi bi-facebook fs-5"></i></a>
+          <a class="text-muted" href="#" aria-label="Instagram"><i class="bi bi-instagram fs-5"></i></a>
+          <a class="text-muted" href="#" aria-label="Twitter"><i class="bi bi-twitter fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center small text-muted">
+      &copy; 2026 NARAKART. All rights reserved.
+    </div>
+  </div>
+</footer>

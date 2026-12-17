@@ -1,0 +1,72 @@
+<div class="min-vh-100 d-flex align-items-center bg-light">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-4">
+        <div class="card border-0 shadow rounded-4">
+          <div class="card-body p-4 p-md-5">
+            <div class="text-center mb-4">
+              <i class="bi bi-person-plus fs-1 text-primary mb-2 d-block"></i>
+              <h2 class="h4 fw-bold mb-0">Create an account</h2>
+            </div>
+
+            <form class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label class="form-label fw-bold" for="regFullName">Full Name</label>
+                <input class="form-control form-control-lg" id="regFullName" type="text"
+                       placeholder="John Doe" aria-describedby="fullNameError" required>
+                <div class="invalid-feedback" id="fullNameError">Please enter your full name.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-bold" for="regEmail">Email address</label>
+                <input class="form-control form-control-lg" id="regEmail" type="email"
+                       placeholder="you@example.com" aria-describedby="regEmailError" required>
+                <div class="invalid-feedback" id="regEmailError">Please enter a valid email address.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-bold" for="regPhone">Phone Number</label>
+                <input class="form-control form-control-lg" id="regPhone" type="tel"
+                       placeholder="+1 (555) 000-0000" aria-describedby="phoneError">
+                <div class="invalid-feedback" id="phoneError">Please enter a valid phone number.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-bold" for="regPassword">Password</label>
+                <input class="form-control form-control-lg" id="regPassword" type="password"
+                       placeholder="••••••••" aria-describedby="passwordHelp regPasswordError" required>
+                <div class="invalid-feedback" id="regPasswordError">Password is required.</div>
+                <div class="strength-meter mt-1">
+                  <div class="strength-fill"></div>
+                </div>
+                <div class="form-text text-muted small">Password strength indicator</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fw-bold" for="regConfirmPassword">Confirm Password</label>
+                <input class="form-control form-control-lg is-invalid" id="regConfirmPassword" type="password"
+                       placeholder="••••••••" aria-describedby="confirmPasswordError" required>
+                <div class="invalid-feedback" id="confirmPasswordError">Passwords do not match.</div>
+              </div>
+
+              <div class="mb-3 form-check">
+                <input class="form-check-input is-invalid" id="terms" type="checkbox" value="" required>
+                <label class="form-check-label" for="terms">
+                  I agree to the <a class="text-primary text-decoration-none" href="#">Terms and Conditions</a> and
+                  <a class="text-primary text-decoration-none" href="#">Privacy Policy</a>
+                </label>
+                <div class="invalid-feedback">You must agree to the terms and conditions.</div>
+              </div>
+
+              <button class="btn btn-primary w-100 py-2 mb-3" type="button">Register</button>
+            </form>
+
+            <div class="text-center small text-muted">
+              Already have an account? <a class="text-primary text-decoration-none fw-bold" href="/login">Login</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

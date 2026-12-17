@@ -1,2 +1,46 @@
-<button class="btn btn-success">Success</button>
+<!-- Shared navbar (logged-out state) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm border-bottom">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="/" aria-label="Go to home page">
+      <i class="bi bi-shop fs-4 me-2 text-primary"></i>
+      <span class="fw-bold fs-5">NARAKART</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+            aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMain">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="/">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/products">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link position-relative" href="/cart" aria-label="Cart, 3 items">
+            Cart
+            <span class="badge bg-primary position-absolute top-0 start-100 translate-middle small">3</span>
+          </a>
+        </li>
+      </ul>
+
+      <form class="d-flex me-3 my-2 my-lg-0" role="search">
+        <input class="form-control form-control-sm me-2" type="search" placeholder="Search products…"
+               aria-label="Search products">
+        <button class="btn btn-outline-secondary btn-sm" type="button" aria-label="Submit search">
+          <i class="bi bi-search"></i>
+        </button>
+      </form>
+
+      <div class="d-flex gap-2">
+        <a href="/login" class="btn btn-outline-primary btn-sm">Login</a>
+        <a href="/register" class="btn btn-primary btn-sm">Register</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
 <router-outlet />

@@ -1,0 +1,364 @@
+<nav class="mb-3">
+  <ol class="breadcrumb small">
+    <li class="breadcrumb-item"><a href="/">Home</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Products</li>
+  </ol>
+</nav>
+
+<div class="container">
+  <div class="row g-4">
+    <!-- Filters sidebar -->
+    <div class="col-lg-3">
+      <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body">
+          <h6 class="fw-bold mb-3">Filters</h6>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold small text-uppercase">Category</label>
+            <div class="list-group list-group-flush small">
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value="all"> All Categories
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value="electronics"> Electronics
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value="footwear"> Footwear
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value="accessories"> Accessories
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value="home"> Home &amp; Living
+              </label>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold small text-uppercase">Brand</label>
+            <div class="list-group list-group-flush small">
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value=""> Brand A
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value=""> Brand B
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value=""> Brand C
+              </label>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold small text-uppercase">Price Range</label>
+            <input class="form-range" type="range" min="0" max="500" value="250" aria-label="Price range">
+            <div class="d-flex justify-content-between small text-muted mt-1">
+              <span>$0</span><span>$500</span>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label fw-bold small text-uppercase">Rating</label>
+            <div class="list-group list-group-flush small">
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value=""> 4 stars &amp; up
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value=""> 3 stars &amp; up
+              </label>
+              <label class="form-check list-group-item p-2">
+                <input class="form-check-input me-2" type="checkbox" value=""> 2 stars &amp; up
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product results -->
+    <div class="col-lg-9">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+          <span class="fw-bold">Showing 1–8 of 8</span> results
+        </div>
+        <div class="dropdown">
+          <button class="btn btn-outline-secondary btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                  aria-expanded="false" aria-label="Sort products">
+            Sort: Featured
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="#">Price: low to high</a></li>
+            <li><a class="dropdown-item" href="#">Price: high to low</a></li>
+            <li><a class="dropdown-item" href="#">Newest first</a></li>
+            <li><a class="dropdown-item" href="#">Rating</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <!-- Product 1 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://www.bbassets.com/media/uploads/p/l/10000428_18-bb-popular-toorarhar-dal.jpg"
+                   class="product-img card-img-top" alt="Test Product" loading="lazy">
+              <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-25%</span>
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Snacks &amp; Branded Foods</div>
+              <h5 class="card-title fs-6 mb-1">Test Product</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+                <span class="text-muted small ms-1">(124)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$100.00</span>
+                <span class="text-muted small text-decoration-line-through">$133.00</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/0d6efd/ffffff?text=Smart+Watch" class="product-img card-img-top"
+                   alt="Smart Watch" loading="lazy">
+              <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-25%</span>
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Electronics</div>
+              <h5 class="card-title fs-6 mb-1">Smart Watch</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></span>
+                <span class="text-muted small ms-1">(86)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$149.00</span>
+                <span class="text-muted small text-decoration-line-through">$199.00</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/ff6f00/ffffff?text=Running+Shoes" class="product-img card-img-top"
+                   alt="Running Shoes" loading="lazy">
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Footwear</div>
+              <h5 class="card-title fs-6 mb-1">Running Shoes</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+                <span class="text-muted small ms-1">(210)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$75.50</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/6c757d/ffffff?text=Leather+Backpack" class="product-img card-img-top"
+                   alt="Leather Backpack" loading="lazy">
+              <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-23%</span>
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Accessories</div>
+              <h5 class="card-title fs-6 mb-1">Leather Backpack</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></span>
+                <span class="text-muted small ms-1">(67)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$65.00</span>
+                <span class="text-muted small text-decoration-line-through">$85.00</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 5 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/28a745/ffffff?text=Coffee+Maker" class="product-img card-img-top"
+                   alt="Coffee Maker" loading="lazy">
+              <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-25%</span>
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Home</div>
+              <h5 class="card-title fs-6 mb-1">Coffee Maker</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></span>
+                <span class="text-muted small ms-1">(153)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$59.99</span>
+                <span class="text-muted small text-decoration-line-through">$79.99</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 6 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/dc3545/ffffff?text=Bluetooth+Speaker" class="product-img card-img-top"
+                   alt="Bluetooth Speaker" loading="lazy">
+              <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-27%</span>
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Electronics</div>
+              <h5 class="card-title fs-6 mb-1">Bluetooth Speaker</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i></span>
+                <span class="text-muted small ms-1">(94)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$39.99</span>
+                <span class="text-muted small text-decoration-line-through">$54.99</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 7 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/17a2b8/ffffff?text=Sunglasses" class="product-img card-img-top"
+                   alt="Sunglasses" loading="lazy">
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Accessories</div>
+              <h5 class="card-title fs-6 mb-1">Sunglasses</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i></span>
+                <span class="text-muted small ms-1">(42)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$45.00</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <!-- Product 8 -->
+        <div class="col-6 col-sm-6 col-md-4 col-lg-3 col-xl-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="position-relative overflow-hidden bg-light">
+              <img src="https://placehold.co/400x400/6f42c1/ffffff?text=Mechanical+Keyboard" class="product-img card-img-top"
+                   alt="Mechanical Keyboard" loading="lazy">
+              <span class="badge badge-discount position-absolute top-0 end-0 m-2 rounded-pill">-21%</span>
+              <div class="product-actions position-absolute bottom-0 end-0 m-2 d-flex gap-2">
+                <button class="btn btn-sm btn-outline-primary p-2 rounded-circle" aria-label="Add to wishlist">
+                  <i class="bi bi-heart"></i>
+                </button>
+                <button class="btn btn-sm btn-primary p-2 rounded-circle" aria-label="Quick view">
+                  <i class="bi bi-eye"></i>
+                </button>
+              </div>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="small text-muted mb-1">Electronics</div>
+              <h5 class="card-title fs-6 mb-1">Mechanical Keyboard</h5>
+              <div class="d-flex align-items-center mb-2">
+                <span class="rating-stars me-1"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+                <span class="text-muted small ms-1">(205)</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="fw-bold">$110.00</span>
+                <span class="text-muted small text-decoration-line-through">$139.00</span>
+              </div>
+              <button class="btn btn-primary w-auto mt-auto">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav class="mt-4" aria-label="Product pagination">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled"><a class="page-link" href="#" aria-label="Previous">Previous</a></li>
+          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+          <li class="page-item"><a class="page-link" href="#" aria-label="Next">Next</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<!-- Empty state block -->
+<section class="empty-state text-center">
+  <i class="bi bi-search-off fs-1 text-muted mb-3 d-block"></i>
+  <h3 class="fw-bold">No products found</h3>
+  <p class="text-muted mb-4">Try adjusting your filters or search for something else.</p>
+  <a href="/products" class="btn btn-primary">Clear filters</a>
+</section>
